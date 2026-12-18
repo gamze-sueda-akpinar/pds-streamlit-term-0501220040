@@ -7,7 +7,7 @@
 
 ## Live Streamlit App
 
-- **Streamlit Community Cloud:** https://<APP-NAME>.streamlit.app *(placeholder — update after deploying)*
+- **Streamlit Community Cloud:** https://pds-app-term-0501220040-28dbz3a3scqhpg6why5cvh.streamlit.app/
 
 ## Project Overview
 
@@ -52,4 +52,4 @@ This is a 6-tab interactive Streamlit classification application built to explor
 
 ## AI Use Statement
 
-*[Placeholder — to be completed by the author.]*
+AI tools were used as a helper for structuring Streamlit tabs, checking scikit-learn Pipeline syntax, and debugging. All code and results were run, reviewed, and verified myself.
