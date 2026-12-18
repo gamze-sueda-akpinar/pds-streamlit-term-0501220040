@@ -187,7 +187,8 @@ with tab2:
         grouped_grades = [df[df["Target"] == t]["Curricular units 1st sem (grade)"].dropna() for t in target_order]
 
         fig, ax = plt.subplots(figsize=(7, 4))
-        ax.boxplot(grouped_grades, labels=target_order, patch_artist=True)
+        ax.boxplot(grouped_grades, patch_artist=True)
+        ax.set_xticklabels(target_order)
         ax.set_title("Curricular Units 1st Sem (Grade) by Target")
         ax.set_xlabel("Target Class")
         ax.set_ylabel("1st Semester Grade")
@@ -335,7 +336,8 @@ with tab3:
     col1, col2 = st.columns([2, 1])
     with col1:
         fig, ax = plt.subplots(figsize=(8, 4))
-        ax.boxplot([numeric_df[c].dropna() for c in available_scale_cols], labels=available_scale_cols)
+        ax.boxplot([numeric_df[c].dropna() for c in available_scale_cols])
+        ax.set_xticklabels(available_scale_cols)
         ax.set_title("Comparison of Feature Scales (Box Plot)")
         ax.set_ylabel("Value Range")
         plt.xticks(rotation=20, ha="right")
